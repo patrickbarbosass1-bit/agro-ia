@@ -1,0 +1,47 @@
+# ⬡ Agro.IA — Diagnóstico de Solos · Região Serrana
+
+Plataforma de diagnóstico inteligente de solos para agricultores da Região Serrana do RJ.  
+Powered by Claude (Anthropic) · Referências: SiBCS EMBRAPA 2018, DORAS 2013, IN MAPA 61/2020.
+
+---
+
+## 🚀 Como publicar (sem usar terminal)
+
+### Passo 1 — Criar conta no GitHub
+1. Acesse **github.com** e crie uma conta gratuita
+2. Clique em **"New repository"** (botão verde)
+3. Nome: `agro-ia` · marque **Public** · clique **Create repository**
+
+### Passo 2 — Enviar os arquivos
+1. Na página do repositório, clique em **"uploading an existing file"**
+2. Arraste **todos os arquivos e pastas** desta pasta para a área indicada
+3. Clique **"Commit changes"**
+
+### Passo 3 — Publicar na Vercel
+1. Acesse **vercel.com** e clique **"Sign up with GitHub"**
+2. Clique **"Add New Project"** → selecione o repositório `agro-ia`
+3. Em **"Environment Variables"**, adicione:
+   - **Name:** `VITE_ANTHROPIC_API_KEY`
+   - **Value:** sua chave da API (obtida em console.anthropic.com)
+4. Clique **"Deploy"** — em ~1 minuto seu app estará no ar! 🎉
+
+---
+
+## 🔑 Obter chave da API Anthropic
+1. Acesse **console.anthropic.com**
+2. Crie uma conta (ou faça login)
+3. Vá em **API Keys** → **Create Key**
+4. Copie a chave e cole na Vercel conforme o Passo 3
+
+---
+
+## 📱 Funcionalidades
+- **Diagnóstico de Solo** — analisa foto do solo via IA, gera laudo técnico com classificação EMBRAPA, pH, cor Munsell, pontuação de saúde e recomendações
+- **Plano de Aplicação** — gera plano detalhado de insumos com doses, cronograma e custo estimado para sua área
+
+## 🌿 Culturas suportadas
+Tomate · Alface · Morango · Brócolis · Couve-Flor · Pimentão · Rúcula · Espinafre · Cenoura · Milho Verde · Feijão-Vagem · Beterraba
+
+---
+
+Desenvolvido com ❤️ para os agricultores da Região Serrana do RJ
